@@ -1,18 +1,20 @@
-let num =33;
+let num =7;
 let count=0;
-if ( num <=1){
-    console.log("Not Prime");
+function checkPrime(num){
+
+    if ( num <=1){
+     return "Not Prime";
 }
-else{
     for(let i=1; i<=num; i++){
         if(num % i=== 0){
             count++;
         }
     }
     if(count === 2){
-        console.log("Prime Number");
+        return "Prime Number";
     }
     else{
-        console.log("Not Prime");
+        return "Not Prime" ;
     }
 }
+console.log (checkPrime(num));
